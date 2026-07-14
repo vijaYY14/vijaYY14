@@ -14,9 +14,12 @@ I'm a UI/UX Designer with 3+ years of experience designing user-friendly digital
 
 ### 📂 Featured Projects
 - CoLivo
-- ParkMate
-- CareerFlow
+Link:https://www.behance.net/gallery/247279939/CoLivo-Case-Study
+
+- Careerflow
+- Link: https://www.behance.net/gallery/248735261/Career-Flow
 - Flowra
+- Link : https://www.behance.net/gallery/249371667/Flowra
 
 ### 🌐 Portfolio
 Behance: https://www.behance.net/vijaykaboddapa
